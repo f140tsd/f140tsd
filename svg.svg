@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="100%" height="280">
+  <defs>
+    
+    <filter id="neon-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="subtle-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'Courier New', Courier, monospace; }
+      .bold-mono { font-family: 'Courier New', Courier, monospace; font-weight: 800; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.1s infinite; }
+      .matrix { font-size: 8px; fill: #ff4d4d; opacity: 0.35; font-family: monospace; }
+    </style>
+  </defs>
+
+  
+  <rect x="2" y="2" width="896" height="276" rx="12" fill="#0d1117" stroke="#da3633" stroke-width="2" />
+
+  
+  <line x1="2" y1="36" x2="898" y2="36" stroke="#da3633" stroke-width="1.5" stroke-opacity="0.7" />
+  <circle cx="24" cy="19" r="5" fill="#ff4d4d" />
+  <circle cx="42" cy="19" r="5" fill="#ff4d4d" />
+  <circle cx="60" cy="19" r="5" fill="#ff4d4d" />
+  <text x="450" y="23" class="mono" font-size="12" fill="#8b949e" text-anchor="middle">dein_username / README.md</text>
+
+  
+  <g transform="translate(36, 0)">
+    <text x="0" y="78" class="mono" font-size="15" fill="#ff4d4d">
+      DEIN_USER@system:~$ <tspan fill="#ffffff">whoami</tspan>
+    </text>
+
+    <text x="0" y="136" class="bold-mono" font-size="46" fill="#ffffff">
+      DEIN NAME
+    </text>
+    <rect x="285" y="98" width="18" height="42" fill="#ff4d4d" class="cursor" filter="url(#neon-glow)" />
+
+    <text x="0" y="180" class="bold-mono" font-size="18" fill="#e6edf3">
+      Full-Stack Developer &amp; Cyber Security Enthusiast
+    </text>
+
+    <text x="0" y="214" class="mono" font-size="14" fill="#8b949e">
+      Stack: Python / TypeScript / Node.js / Docker / Linux / Bash
+    </text>
+
+    <g transform="translate(0, 246)" font-size="13" class="mono">
+      <text fill="#da3633">[Portfolio]</text>
+      <text x="110" fill="#da3633">[GitHub]</text>
+      <text x="200" fill="#da3633">[Telegram]</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(680, 150)">
+    <g class="matrix">
+      <text x="-90" y="-100">0 1 0 1</text>
+      <text x="-90" y="-85">1 0 1 0</text>
+      <text x="-90" y="-70">0 0 1 1</text>
+      <text x="-90" y="-55">1 1 0 0</text>
+      <text x="-65" y="-110">1 0 1 1</text>
+      <text x="-65" y="-95">0 1 0 1</text>
+      <text x="-65" y="-80">1 0 0 1</text>
+      <text x="-65" y="-65">0 1 1 0</text>
+      <text x="100" y="-105">0 1 0 1</text>
+      <text x="100" y="-90">1 1 0 1</text>
+      <text x="100" y="-75">0 0 1 0</text>
+      <text x="100" y="-60">1 0 1 1</text>
+      <text x="125" y="-95">1 0 1</text>
+      <text x="125" y="-80">0 1 0</text>
+      <text x="125" y="-65">1 1 1</text>
+    </g>
+
+    <circle cx="-50" cy="-20" r="30" fill="none" stroke="#da3633" stroke-width="1" stroke-dasharray="4,6" opacity="0.4" />
+    <circle cx="110" cy="-60" r="40" fill="none" stroke="#da3633" stroke-width="1" stroke-dasharray="5,3" opacity="0.5" />
+    <circle cx="110" cy="-60" r="25" fill="none" stroke="#ff4d4d" stroke-width="1.5" stroke-dasharray="15,10" opacity="0.6" filter="url(#subtle-glow)" />
+    <line x1="95" y1="-60" x2="125" y2="-60" stroke="#ff4d4d" stroke-width="1" opacity="0.6" />
+    <line x1="110" y1="-75" x2="110" y2="-45" stroke="#ff4d4d" stroke-width="1" opacity="0.6" />
+
+    <path d="M -90 -30 L -75 -15 L -75 20 L -60 35" fill="none" stroke="#da3633" stroke-width="1.5" opacity="0.4" />
+    <path d="M 80 -100 L 95 -85 L 95 -40" fill="none" stroke="#da3633" stroke-width="1.5" opacity="0.4" />
+    <circle cx="-60" cy="35" r="2" fill="#ff4d4d" />
+
+    <path d="M -85 70 C -70 20, -55 5, -25 0 L 25 0 C 55 5, 70 20, 85 70 Z" fill="#180709" stroke="#da3633" stroke-width="2.5" />
+    <path d="M -70 70 C -60 30, -45 15, -25 10 L 25 10 C 45 15, 60 30, 70 70 Z" fill="#090304" opacity="0.8" />
+
+    <path d="M -45 -10 C -45 -65, -30 -85, 0 -85 C 30 -85, 45 -65, 45 -10 C 42 15, 40 30, 35 40 L -35 40 C -40 30, -42 15, -45 -10 Z" fill="#1a080a" stroke="#da3633" stroke-width="2.5" />
+    <path d="M -38 -8 C -38 -58, -25 -75, 0 -75 C 25 -75, 38 -58, 38 -8 C 35 15, 32 30, 28 35 L -28 35 C -32 30, -35 15, -38 -8 Z" fill="#090304" stroke="#ff4d4d" stroke-width="1" opacity="0.7" />
+
+    <path d="M -44 -40 C -40 -70, 40 -70, 44 -40" fill="none" stroke="#ff4d4d" stroke-width="2.5" opacity="0.8" />
+    <rect x="-48" y="-45" width="10" height="20" rx="3" fill="#180709" stroke="#da3633" stroke-width="2" />
+    <rect x="38" y="-45" width="10" height="20" rx="3" fill="#180709" stroke="#da3633" stroke-width="2" />
+    <path d="M -40 -30 L -25 -20 L -18 -22" fill="none" stroke="#ff4d4d" stroke-width="1.5" />
+    <circle cx="-16" cy="-22" r="2.5" fill="#ff4d4d" filter="url(#subtle-glow)" />
+
+    <g filter="url(#neon-glow)">
+      <polygon points="-22,-36 -6,-34 -12,-26 -22,-28" fill="#ff4d4d" />
+      <polygon points="22,-36 6,-34 12,-26 22,-28" fill="#ff4d4d" />
+      <polygon points="-4,-22 0,-16 4,-22" fill="#da3633" />
+      <path d="M -16,-10 L 16,-10 M -12,-2 L 12,-2 M -16,-10 L -16,3 M -12,-10 L -12,3 M -8,-10 L -8,3 M -4,-10 L -4,3 M 0,-10 L 0,3 M 4,-10 L 4,3 M 8,-10 L 8,3 M 12,-10 L 12,3 M 16,-10 L 16,3" fill="none" stroke="#ff4d4d" stroke-width="1.5" />
+      <path d="M -26,-20 L -22,-6 L -16,6 L 16,6 L 22,-6 L 26,-20" fill="none" stroke="#ff4d4d" stroke-width="1.5" />
+    </g>
+
+    <g transform="translate(0, 32)">
+      <polygon points="-55,10 -35,-25 35,-25 55,10" fill="#140507" stroke="#ff4d4d" stroke-width="2" filter="url(#subtle-glow)" />
+      <text x="0" y="-12" class="mono" font-size="8" fill="#ff4d4d" font-weight="bold" text-anchor="middle" filter="url(#neon-glow)">&gt;_ ROOT ACCESS</text>
+      <text x="0" y="-3" class="mono" font-size="6" fill="#ff4d4d" text-anchor="middle" opacity="0.8">0101 1010 1100</text>
+
+      <polygon points="-65,12 -55,36 55,36 65,12" fill="#0d1117" stroke="#da3633" stroke-width="2" />
+      <polygon points="-52,16 -44,32 44,32 52,16" fill="#140507" stroke="#ff4d4d" stroke-width="1" opacity="0.7" />
+      <line x1="-48" y1="20" x2="48" y2="20" stroke="#ff4d4d" stroke-width="0.8" opacity="0.6" />
+      <line x1="-46" y1="24" x2="46" y2="24" stroke="#ff4d4d" stroke-width="0.8" opacity="0.6" />
+      <line x1="-44" y1="28" x2="44" y2="28" stroke="#ff4d4d" stroke-width="0.8" opacity="0.6" />
+    </g>
+
+    <circle cx="-65" cy="-70" r="1.5" fill="#ff4d4d" filter="url(#subtle-glow)" />
+    <circle cx="-35" cy="-105" r="1.5" fill="#ff4d4d" />
+    <circle cx="55" cy="-90" r="1.5" fill="#ff4d4d" filter="url(#subtle-glow)" />
+    <circle cx="75" cy="-40" r="1" fill="#ff4d4d" />
+    <circle cx="-75" cy="10" r="1" fill="#ff4d4d" />
+  </g>
+</svg>
